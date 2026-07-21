@@ -1,3 +1,9 @@
+## fumadocs-ui@16.12.0
+
+### Introduce Glass Layout
+
+A new layout for docs, a smooth, beautiful variant built around floating, translucent panels.
+
 ## fumadocs-ui@16.11.5
 
 ### Correct codeblock props

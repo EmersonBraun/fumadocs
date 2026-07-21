@@ -1,3 +1,13 @@
+## @fumadocs/base-ui@16.12.0
+
+### Fix invalid list semantics in Home layout navbar
+
+`NavigationMenu.List` in the Home layout header defaults to a `<ul>`, but its direct children (nav title link, link groups, control clusters) are not `<li>` elements, which is an accessibility violation (axe `list`, serious) on every page using `HomeLayout`. Render it as a `<div>` instead — the same intent as the Radix UI variant, which already renders its list as a non-`<ul>` element via `asChild`.
+
+### Introduce Glass Layout
+
+A new layout for docs, a smooth, beautiful variant built around floating, translucent panels.
+
 ## @fumadocs/base-ui@16.11.5
 
 ### Correct codeblock props

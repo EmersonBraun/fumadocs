@@ -1,3 +1,11 @@
+## @fumadocs/satteri@0.3.0
+
+### Support local file-system content source via Satteri
+
+Use Satteri to load local MD/MDX files as content sources.
+
+### Extract shared local content source logic to `@fumadocs/local-content`
+
 ## @fumadocs/satteri@0.2.0
 
 ### Default to Base UI
